@@ -39,6 +39,12 @@ The component has no dependencies beyond `react` and `framer`.
 - The demo images in the default cards are loaded from Unsplash. Replace them with your own images in the **Media** control.
 - Inside the Framer canvas the ring stays still (static render) to keep the editor fast.
 
+## Follow / Connect
+
+- X (Twitter): [@just_minal](https://x.com/just_minal) and [@justmehul](https://x.com/justmehul)
+- Store: [justminal.getly.page](https://justminal.getly.page)
+- Framer profile: [framer.com/@justmehul](https://framer.com/@justmehul)
+
 ## License
 
 [MIT](./LICENSE) © 2026 Mehul Chauhan. Free to use in personal and commercial projects.
