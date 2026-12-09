@@ -2,7 +2,7 @@
 
 A free, open-source [Framer](https://www.framer.com) code component: a 3D ring gallery where cards orbit in a smooth carousel. Drag, scroll or click to rotate, with optional glass-edge cards, parallax tilt, shine, depth blur and more.
 
-By [Mehul (@justmehul)](https://framer.com/@justmehul).
+By Mehul Chauhan.
 
 ## Use it in Framer
 
@@ -43,8 +43,6 @@ The component has no dependencies beyond `react` and `framer`.
 
 - X (Twitter): [@just_minal](https://x.com/just_minal) and [@justmehul](https://x.com/justmehul)
 - Store: [justminal.getly.page](https://justminal.getly.page)
-- Framer profile: [framer.com/@justmehul](https://framer.com/@justmehul)
-- Framer profile: [framer.com/@just-minal](https://www.framer.com/@just-minal/)
 
 ## License
 
