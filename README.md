@@ -44,6 +44,7 @@ The component has no dependencies beyond `react` and `framer`.
 - X (Twitter): [@just_minal](https://x.com/just_minal) and [@justmehul](https://x.com/justmehul)
 - Store: [justminal.getly.page](https://justminal.getly.page)
 - Framer profile: [framer.com/@justmehul](https://framer.com/@justmehul)
+- Framer profile: [framer.com/@just-minal](https://www.framer.com/@just-minal/)
 
 ## License
 
